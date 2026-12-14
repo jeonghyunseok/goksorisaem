@@ -228,6 +228,7 @@ def load_keywords():
         "fear": raw.get("fear", {}),
         "hope": raw.get("hope", {}),
         "resign": raw.get("resign", {}),
+        "display_stop": set(raw.get("display_stop", [])),
     }
 
 
@@ -239,13 +240,29 @@ def count_family(text: str, table: dict) -> float:
     return total
 
 
+def pick_keywords(hits: dict, lex: dict, limit: int = 3):
+    """보여 줄 대표 키워드. 무게가 큰 단어를 먼저, 화면에 의미 없는 말은 뺀다."""
+    scores = []
+    for family in ("fear", "hope", "resign"):
+        table = lex.get(family, {})
+        for word, count in hits[family].items():
+            if word in lex.get("display_stop", set()):
+                continue
+            if len(word) < 2 or all(ch in "ㅋㅎ" for ch in word):
+                continue
+            scores.append((float(table.get(word, 1.0)) * count, count, word))
+    scores.sort(key=lambda row: (-row[0], -row[1], row[2]))
+    return [word for _, _, word in scores[:limit]]
+
+
 def score_text(posts, lex):
     """종토방 글 묶음 -> 곡소리 점수 + 공포/희망/해탈 비율 + 대표 키워드."""
     fear = hope = resign = 0.0
     hits = {"fear": {}, "hope": {}, "resign": {}}
     for post in posts:
         text = f"{post['title']} {post.get('body','')}"
-        for family, table in lex.items():
+        for family in ("fear", "hope", "resign"):
+            table = lex[family]
             for word, weight in table.items():
                 if word in text:
                     hits[family][word] = hits[family].get(word, 0) + 1
@@ -273,18 +290,13 @@ def score_text(posts, lex):
     words = []
     for family in ("fear", "hope", "resign"):
         words.extend(hits[family].keys())
-    # 등장 횟수 기준 상위 키워드
-    counts: dict[str, int] = {}
-    for family in hits:
-        for word, cnt in hits[family].items():
-            counts[word] = counts.get(word, 0) + cnt
-    keywords = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[:3]
+    keywords = pick_keywords(hits, lex)
     return {
         "text_score": round(text_score, 1),
         "fear_pct": fear_pct,
         "hope_pct": hope_pct,
         "resign_pct": resign_pct,
-        "keywords": [word for word, _ in keywords],
+        "keywords": keywords,
         "hits": len(posts),
     }
 

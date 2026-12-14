@@ -158,10 +158,11 @@
       item.className = "rank-item";
       setBandColor(item, s.goksori);
 
+      const stop = new Set((state.lex && state.lex.display_stop) || []);
       const kw =
         (s.keywords || [])
-          .filter((k) => k.length >= 2 && !/^[ㅋㅎ]+$/.test(k))
-          .slice(0, 3)
+          .filter((k) => k.length >= 2 && !stop.has(k) && !/^[ㅋㅎ]+$/.test(k))
+          .slice(0, 2)
           .join(" · ") || "종토방 글 없음";
       const btn = document.createElement("button");
       btn.type = "button";
@@ -258,13 +259,18 @@
           count += 1;
           idx = lower.indexOf(word, idx + word.length);
         }
-        if (count) counts[word] = (counts[word] || 0) + count;
+        if (count) {
+          const weight = Number(table[word]) || 1;
+          const prev = counts[word];
+          counts[word] = { score: (prev ? prev.score : 0) + weight * count, count: (prev ? prev.count : 0) + count };
+        }
       }
     }
+    const stop = new Set(lex.display_stop || []);
     const keywords = Object.entries(counts)
-      .filter(([w]) => w.length >= 2 && !/^[ㅋㅎ]+$/.test(w))
-      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-      .slice(0, 6)
+      .filter(([w]) => !stop.has(w) && w.length >= 2 && !/^[ㅋㅎ]+$/.test(w))
+      .sort((a, b) => b[1].score - a[1].score || b[1].count - a[1].count || a[0].localeCompare(b[0]))
+      .slice(0, 5)
       .map(([w]) => w);
 
     return { score: Math.max(0, Math.min(100, score)), fearPct, hopePct, resignPct, keywords };
