@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-14T12:17:12+09:00",
- "updated_at": "2026-12-14T12:17:56+09:00",
+ "generated_at": "2026-12-14T12:24:23+09:00",
+ "updated_at": "2026-12-14T12:25:10+09:00",
  "market_state": "open",
- "market_index": 35,
+ "market_index": 36,
  "band": "술렁",
  "band_key": "restless",
- "avg_change_pct": 2.96,
+ "avg_change_pct": 2.88,
  "down_count": 2,
  "total_count": 20,
  "indices": {
   "코스피": {
-   "value": 5162.13,
-   "change_pct": 1.93
+   "value": 5154.75,
+   "change_pct": 1.79
   },
   "코스닥": {
-   "value": 732.38,
-   "change_pct": 3.46
+   "value": 731.31,
+   "change_pct": 3.31
   }
  },
  "top": [
   {
+   "code": "005490",
+   "name": "POSCO홀딩스",
+   "goksori": 58,
+   "change_pct": 0.18
+  },
+  {
    "code": "034020",
    "name": "두산에너빌리티",
    "goksori": 57,
-   "change_pct": 1.26
-  },
-  {
-   "code": "005490",
-   "name": "POSCO홀딩스",
-   "goksori": 57,
-   "change_pct": 0.36
+   "change_pct": 1.15
   },
   {
    "code": "105560",
    "name": "KB금융",
    "goksori": 46,
-   "change_pct": 0.84
+   "change_pct": 0.77
   }
  ],
  "board_ok": 20,
@@ -44,34 +44,34 @@
    "code": "005930",
    "name": "삼성전자",
    "ticker": "005930.KS",
-   "price": 177100.0,
-   "change_pct": 0.68,
+   "price": 177000.0,
+   "change_pct": 0.63,
    "prev_close": 175900.0,
-   "goksori": 34,
-   "fear_pct": 19,
-   "hope_pct": 76,
-   "resign_pct": 5,
+   "goksori": 39,
+   "fear_pct": 20,
+   "hope_pct": 66,
+   "resign_pct": 14,
    "keywords": [
-    "자사주",
-    "ㅋㅋ",
-    "간다"
+    "상승",
+    "세금",
+    "실적"
    ],
    "hits": 30,
    "samples": [
     {
-     "title": "외놈들 더 팔애들없나 ㅡ.ㅡ",
-     "time": "12:17",
-     "url": "https://stock.naver.com/domestic/stock/005930/discussion/433799717"
+     "title": "평단 239711원",
+     "time": "12:24",
+     "url": "https://stock.naver.com/domestic/stock/005930/discussion/433800149"
     },
     {
-     "title": "자, 이제 즐거운 점심시간이다",
-     "time": "12:17",
-     "url": "https://stock.naver.com/domestic/stock/005930/discussion/433799716"
+     "title": "기업들은 세금이 너무 비싸서 울며 겨자먹기로 누르고 알짜 기업는 해외로 빠지고",
+     "time": "12:23",
+     "url": "https://stock.naver.com/domestic/stock/005930/discussion/433800139"
     },
     {
-     "title": "얘들아..ㅋㅋ 금욜날 ...미..필반 오른거에 비해서..",
-     "time": "12:16",
-     "url": "https://stock.naver.com/domestic/stock/005930/discussion/433799710"
+     "title": "성공이네요 ㅎㅎㅎ~",
+     "time": "12:23",
+     "url": "https://stock.naver.com/domestic/stock/005930/discussion/433800130"
     }
    ],
    "band": "술렁",
@@ -81,47 +81,47 @@
    "code": "000660",
    "name": "SK하이닉스",
    "ticker": "000660.KS",
-   "price": 1217000.0,
-   "change_pct": 4.46,
+   "price": 1214000.0,
+   "change_pct": 4.21,
    "prev_close": 1165000.0,
-   "goksori": 24,
-   "fear_pct": 28,
-   "hope_pct": 68,
-   "resign_pct": 4,
+   "goksori": 33,
+   "fear_pct": 42,
+   "hope_pct": 53,
+   "resign_pct": 5,
    "keywords": [
     "자사주",
     "폭락",
-    "ㅋㅋ"
+    "그냥"
    ],
    "hits": 30,
    "samples": [
     {
-     "title": "자사주매입 사이클 한번만 더돌리면 삼전 따겠는데?",
-     "time": "12:17",
-     "url": "https://stock.naver.com/domestic/stock/000660/discussion/433799721"
+     "title": "지금부터",
+     "time": "12:24",
+     "url": "https://stock.naver.com/domestic/stock/000660/discussion/433800168"
     },
     {
-     "title": "대형사고 터졌다",
-     "time": "12:17",
-     "url": "https://stock.naver.com/domestic/stock/000660/discussion/433799719"
+     "title": "탈출기회 하루 남았다",
+     "time": "12:23",
+     "url": "https://stock.naver.com/domestic/stock/000660/discussion/433800084"
     },
     {
-     "title": "분봉보고있지?",
-     "time": "12:17",
-     "url": "https://stock.naver.com/domestic/stock/000660/discussion/433799714"
+     "title": "시총 850조에서 뭘 고민하냐?",
+     "time": "12:22",
+     "url": "https://stock.naver.com/domestic/stock/000660/discussion/433800062"
     }
    ],
-   "band": "평온",
-   "band_key": "calm"
+   "band": "술렁",
+   "band_key": "restless"
   },
   {
    "code": "373220",
    "name": "LG에너지솔루션",
    "ticker": "373220.KS",
-   "price": 346500.0,
-   "change_pct": 5.0,
+   "price": 346000.0,
+   "change_pct": 4.85,
    "prev_close": 330000.0,
-   "goksori": 28,
+   "goksori": 29,
    "fear_pct": 33,
    "hope_pct": 55,
    "resign_pct": 12,
@@ -155,20 +155,25 @@
    "code": "207940",
    "name": "삼성바이오로직스",
    "ticker": "207940.KS",
-   "price": 1516000.0,
-   "change_pct": 4.77,
+   "price": 1514000.0,
+   "change_pct": 4.63,
    "prev_close": 1447000.0,
-   "goksori": 43,
+   "goksori": 42,
    "fear_pct": 47,
-   "hope_pct": 26,
-   "resign_pct": 27,
+   "hope_pct": 29,
+   "resign_pct": 24,
    "keywords": [
     "ㅎㅎ",
-    "ㅋㅋ",
-    "그냥"
+    "매수",
+    "ㅋㅋ"
    ],
    "hits": 30,
    "samples": [
+    {
+     "title": "바이오 이제 출발합니다",
+     "time": "12:18",
+     "url": "https://stock.naver.com/domestic/stock/207940/discussion/433799789"
+    },
     {
      "title": "오늘 삼전닉스가 오르길래",
      "time": "12:11",
@@ -178,11 +183,6 @@
      "title": "지수가 내리던 오르던",
      "time": "12:01",
      "url": "https://stock.naver.com/domestic/stock/207940/discussion/433798731"
-    },
-    {
-     "title": "너가 올라야 삼닉이 떨어진다",
-     "time": "11:54",
-     "url": "https://stock.naver.com/domestic/stock/207940/discussion/433798261"
     }
    ],
    "band": "술렁",
@@ -195,31 +195,31 @@
    "price": 270500.0,
    "change_pct": -0.37,
    "prev_close": 271500.0,
-   "goksori": 41,
-   "fear_pct": 23,
-   "hope_pct": 69,
-   "resign_pct": 8,
+   "goksori": 40,
+   "fear_pct": 21,
+   "hope_pct": 70,
+   "resign_pct": 9,
    "keywords": [
     "급등",
-    "간다",
+    "ㅋㅋ",
     "매수"
    ],
    "hits": 30,
    "samples": [
     {
-     "title": "뒤진불알이지만",
-     "time": "12:16",
-     "url": "https://stock.naver.com/domestic/stock/005380/discussion/433799711"
+     "title": "지금이라도",
+     "time": "12:24",
+     "url": "https://stock.naver.com/domestic/stock/005380/discussion/433800154"
     },
     {
-     "title": "프매그대로 매수하것네 30만주 매수해야함",
-     "time": "12:12",
-     "url": "https://stock.naver.com/domestic/stock/005380/discussion/433799425"
+     "title": "현대 모비스는 가는데",
+     "time": "12:23",
+     "url": "https://stock.naver.com/domestic/stock/005380/discussion/433800095"
     },
     {
-     "title": "모비스 따가리",
-     "time": "12:11",
-     "url": "https://stock.naver.com/domestic/stock/005380/discussion/433799332"
+     "title": "셧다운해킹된 LG엔솔도 어제오늘 10% 다른잡주 배터리주들 60%급등 최근 70%다 올랐다",
+     "time": "12:22",
+     "url": "https://stock.naver.com/domestic/stock/005380/discussion/433800033"
     }
    ],
    "band": "술렁",
@@ -244,6 +244,11 @@
    "hits": 30,
    "samples": [
     {
+     "title": "피갇은 돈인대 나는 왜이리 주식복이 없는지, 해도해도 너무한다. 어휴 진짜 열불나고 야마 돌아 미치것읍니다",
+     "time": "12:20",
+     "url": "https://stock.naver.com/domestic/stock/000270/discussion/433799921"
+    },
+    {
      "title": "신한과골드의주가조작.",
      "time": "11:03",
      "url": "https://stock.naver.com/domestic/stock/000270/discussion/433794146"
@@ -252,11 +257,6 @@
      "title": "매도2만 천하의사기꾼 흉악한 신한증권도적늄은 이용하지말자=아주 재수없다",
      "time": "10:54",
      "url": "https://stock.naver.com/domestic/stock/000270/discussion/433793307"
-    },
-    {
-     "title": "근데 기아 배당금 최소 6천원보장 정책 이거 맞냐?",
-     "time": "10:02",
-     "url": "https://stock.naver.com/domestic/stock/000270/discussion/433788503"
     }
    ],
    "band": "술렁",
@@ -266,34 +266,34 @@
    "code": "035420",
    "name": "NAVER",
    "ticker": "035420.KS",
-   "price": 159600.0,
-   "change_pct": 0.38,
+   "price": 159500.0,
+   "change_pct": 0.31,
    "prev_close": 159000.0,
-   "goksori": 37,
-   "fear_pct": 21,
-   "hope_pct": 71,
-   "resign_pct": 8,
+   "goksori": 41,
+   "fear_pct": 31,
+   "hope_pct": 64,
+   "resign_pct": 5,
    "keywords": [
-    "매수",
-    "그냥",
-    "상승"
+    "간다",
+    "올라",
+    "그냥"
    ],
    "hits": 30,
    "samples": [
     {
-     "title": "뭐하냐?",
-     "time": "12:16",
-     "url": "https://stock.naver.com/domestic/stock/035420/discussion/433799697"
+     "title": "데센주오를때꿈적도안하다가",
+     "time": "12:24",
+     "url": "https://stock.naver.com/domestic/stock/035420/discussion/433800167"
     },
     {
-     "title": "90억 보유자다",
-     "time": "12:15",
-     "url": "https://stock.naver.com/domestic/stock/035420/discussion/433799596"
+     "title": "수연아 넌 내년 주총때 봐^^",
+     "time": "12:24",
+     "url": "https://stock.naver.com/domestic/stock/035420/discussion/433800166"
     },
     {
-     "title": "결국",
-     "time": "12:13",
-     "url": "https://stock.naver.com/domestic/stock/035420/discussion/433799513"
+     "title": "주가꼬라지보면 제대로 배끼지도 못한듯",
+     "time": "12:23",
+     "url": "https://stock.naver.com/domestic/stock/035420/discussion/433800125"
     }
    ],
    "band": "술렁",
@@ -306,31 +306,31 @@
    "price": 31750.0,
    "change_pct": 4.61,
    "prev_close": 30350.0,
-   "goksori": 34,
-   "fear_pct": 29,
-   "hope_pct": 44,
-   "resign_pct": 27,
+   "goksori": 37,
+   "fear_pct": 39,
+   "hope_pct": 37,
+   "resign_pct": 24,
    "keywords": [
     "ㅋㅋ",
-    "간다",
-    "ㅎㅎ"
+    "ㅎㅎ",
+    "간다"
    ],
    "hits": 30,
    "samples": [
     {
+     "title": "김범수는 무죄받고 잠수탓나여??",
+     "time": "12:21",
+     "url": "https://stock.naver.com/domestic/stock/035720/discussion/433800013"
+    },
+    {
+     "title": "32280몰빵",
+     "time": "12:18",
+     "url": "https://stock.naver.com/domestic/stock/035720/discussion/433799773"
+    },
+    {
      "title": "모빌리티실적제외면",
      "time": "12:11",
      "url": "https://stock.naver.com/domestic/stock/035720/discussion/433799391"
-    },
-    {
-     "title": "범수 나서야!",
-     "time": "12:11",
-     "url": "https://stock.naver.com/domestic/stock/035720/discussion/433799376"
-    },
-    {
-     "title": "급후회",
-     "time": "12:07",
-     "url": "https://stock.naver.com/domestic/stock/035720/discussion/433799092"
     }
    ],
    "band": "술렁",
@@ -377,13 +377,13 @@
    "code": "034020",
    "name": "두산에너빌리티",
    "ticker": "034020.KS",
-   "price": 48350.0,
-   "change_pct": 1.26,
+   "price": 48300.0,
+   "change_pct": 1.15,
    "prev_close": 47750.0,
    "goksori": 57,
    "fear_pct": 45,
-   "hope_pct": 24,
-   "resign_pct": 31,
+   "hope_pct": 23,
+   "resign_pct": 32,
    "keywords": [
     "ㅋㅋ",
     "그냥",
@@ -391,6 +391,11 @@
    ],
    "hits": 30,
    "samples": [
+    {
+     "title": "수급실종!",
+     "time": "12:21",
+     "url": "https://stock.naver.com/domestic/stock/034020/discussion/433800000"
+    },
     {
      "title": "두산 좀 올라갑시다",
      "time": "12:16",
@@ -400,11 +405,6 @@
      "title": "1만주씩 알박아 놓으신분",
      "time": "12:16",
      "url": "https://stock.naver.com/domestic/stock/034020/discussion/433799647"
-    },
-    {
-     "title": "황제주를~",
-     "time": "12:12",
-     "url": "https://stock.naver.com/domestic/stock/034020/discussion/433799440"
     }
    ],
    "band": "비명",
@@ -414,34 +414,34 @@
    "code": "068270",
    "name": "셀트리온",
    "ticker": "068270.KS",
-   "price": 224500.0,
-   "change_pct": 3.22,
+   "price": 223500.0,
+   "change_pct": 2.76,
    "prev_close": 217500.0,
-   "goksori": 25,
-   "fear_pct": 13,
-   "hope_pct": 74,
+   "goksori": 27,
+   "fear_pct": 15,
+   "hope_pct": 72,
    "resign_pct": 13,
    "keywords": [
     "상승",
-    "ㅋㅋ",
-    "간다"
+    "배당",
+    "ㅋㅋ"
    ],
    "hits": 30,
    "samples": [
     {
+     "title": "쌈바 200에",
+     "time": "12:22",
+     "url": "https://stock.naver.com/domestic/stock/068270/discussion/433800021"
+    },
+    {
+     "title": "삼바 삼성에 모두 5%상승",
+     "time": "12:19",
+     "url": "https://stock.naver.com/domestic/stock/068270/discussion/433799872"
+    },
+    {
      "title": "셀트야!",
      "time": "12:17",
      "url": "https://stock.naver.com/domestic/stock/068270/discussion/433799743"
-    },
-    {
-     "title": "배당",
-     "time": "12:15",
-     "url": "https://stock.naver.com/domestic/stock/068270/discussion/433799635"
-    },
-    {
-     "title": "다음주부터 1월 중순까지 힘차게 달리겠네요",
-     "time": "12:13",
-     "url": "https://stock.naver.com/domestic/stock/068270/discussion/433799487"
     }
    ],
    "band": "술렁",
@@ -451,10 +451,10 @@
    "code": "005490",
    "name": "POSCO홀딩스",
    "ticker": "005490.KS",
-   "price": 278000.0,
-   "change_pct": 0.36,
+   "price": 277500.0,
+   "change_pct": 0.18,
    "prev_close": 277000.0,
-   "goksori": 57,
+   "goksori": 58,
    "fear_pct": 50,
    "hope_pct": 31,
    "resign_pct": 19,
@@ -488,34 +488,34 @@
    "code": "006400",
    "name": "삼성SDI",
    "ticker": "006400.KS",
-   "price": 487000.0,
-   "change_pct": 7.39,
+   "price": 486000.0,
+   "change_pct": 7.17,
    "prev_close": 453500.0,
-   "goksori": 23,
-   "fear_pct": 37,
-   "hope_pct": 60,
-   "resign_pct": 3,
+   "goksori": 20,
+   "fear_pct": 30,
+   "hope_pct": 65,
+   "resign_pct": 5,
    "keywords": [
     "매수",
     "간다",
-    "상승"
+    "폭등"
    ],
    "hits": 30,
    "samples": [
     {
-     "title": "동생 더블유씨피도 끌어줘라",
-     "time": "12:15",
-     "url": "https://stock.naver.com/domestic/stock/006400/discussion/433799602"
+     "title": "삼성전자의 모덱서스 인수",
+     "time": "12:24",
+     "url": "https://stock.naver.com/domestic/stock/006400/discussion/433800194"
     },
     {
-     "title": "(중요)SDI,오늘 장중 493,000원(+8.71%)까지 치솟은 배경 분석 feat. 제미나이",
-     "time": "12:13",
-     "url": "https://stock.naver.com/domestic/stock/006400/discussion/433799462"
+     "title": "휴먼로봇용 전고체 배터리",
+     "time": "12:22",
+     "url": "https://stock.naver.com/domestic/stock/006400/discussion/433800040"
     },
     {
-     "title": "매매는 역쉬 놀러와서 하는게 최고",
-     "time": "12:08",
-     "url": "https://stock.naver.com/domestic/stock/006400/discussion/433799146"
+     "title": "미리 잡아놓으니까",
+     "time": "12:17",
+     "url": "https://stock.naver.com/domestic/stock/006400/discussion/433799764"
     }
    ],
    "band": "평온",
@@ -562,8 +562,8 @@
    "code": "105560",
    "name": "KB금융",
    "ticker": "105560.KS",
-   "price": 144600.0,
-   "change_pct": 0.84,
+   "price": 144500.0,
+   "change_pct": 0.77,
    "prev_close": 143400.0,
    "goksori": 46,
    "fear_pct": 43,
@@ -599,10 +599,10 @@
    "code": "055550",
    "name": "신한지주",
    "ticker": "055550.KS",
-   "price": 85500.0,
-   "change_pct": 0.23,
+   "price": 85300.0,
+   "change_pct": 0.0,
    "prev_close": 85300.0,
-   "goksori": 44,
+   "goksori": 45,
    "fear_pct": 18,
    "hope_pct": 54,
    "resign_pct": 28,
@@ -629,17 +629,17 @@
      "url": "https://stock.naver.com/domestic/stock/055550/discussion/433778083"
     }
    ],
-   "band": "술렁",
-   "band_key": "restless"
+   "band": "비명",
+   "band_key": "scream"
   },
   {
    "code": "012330",
    "name": "현대모비스",
    "ticker": "012330.KS",
-   "price": 384000.0,
-   "change_pct": 2.67,
+   "price": 385000.0,
+   "change_pct": 2.94,
    "prev_close": 374000.0,
-   "goksori": 23,
+   "goksori": 22,
    "fear_pct": 10,
    "hope_pct": 82,
    "resign_pct": 8,
@@ -651,6 +651,11 @@
    "hits": 30,
    "samples": [
     {
+     "title": "매청권",
+     "time": "12:19",
+     "url": "https://stock.naver.com/domestic/stock/012330/discussion/433799880"
+    },
+    {
      "title": "\"美 국방수권법 수혜, CES 기대도\"..주목받는 현대모비스 '로보틱스'",
      "time": "12:17",
      "url": "https://stock.naver.com/domestic/stock/012330/discussion/433799736"
@@ -659,11 +664,6 @@
      "title": "43만 120일선돌파 바로 50만가겠네",
      "time": "12:15",
      "url": "https://stock.naver.com/domestic/stock/012330/discussion/433799585"
-    },
-    {
-     "title": "이제 시작이라 말하였노라",
-     "time": "12:12",
-     "url": "https://stock.naver.com/domestic/stock/012330/discussion/433799403"
     }
    ],
    "band": "평온",
@@ -673,8 +673,8 @@
    "code": "352820",
    "name": "하이브",
    "ticker": "352820.KS",
-   "price": 190800.0,
-   "change_pct": 8.41,
+   "price": 190600.0,
+   "change_pct": 8.3,
    "prev_close": 176000.0,
    "goksori": 24,
    "fear_pct": 20,
@@ -710,10 +710,10 @@
    "code": "259960",
    "name": "크래프톤",
    "ticker": "259960.KS",
-   "price": 206500.0,
-   "change_pct": 3.93,
+   "price": 207000.0,
+   "change_pct": 4.18,
    "prev_close": 198700.0,
-   "goksori": 40,
+   "goksori": 39,
    "fear_pct": 37,
    "hope_pct": 36,
    "resign_pct": 27,
