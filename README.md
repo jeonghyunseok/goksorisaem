@@ -2,7 +2,7 @@
 
 종토방(네이버 증권 종목토론방) 분위기와 실제 주가 낙폭을 겹쳐서 오늘 시장의 "곡소리"를 0~100으로 보여 주는 웹사이트입니다.
 
-- 라이브: https://jeonghyunseok.github.io/goksorisaem/
+- 라이브: https://jeonghyunseok.github.io/goksorisam/
 - 서버·DB 없음. 정적 파일 + GitHub Pages + GitHub Actions 만 씁니다.
 
 ## 구성
@@ -14,8 +14,18 @@ assets/app.js             화면 로직 + 붙여넣기 판독기
 data/goksori.json         오늘 데이터 (Actions 가 자동 갱신)
 data/keywords.json        공포·희망·해탈 키워드 사전 (수집기와 화면이 함께 씀)
 scripts/fetch_goksori.py  데이터 수집기 (표준 라이브러리만 사용)
-.github/workflows/update-goksori.yml   장중 자동 갱신
+docs/github-actions-update-goksori.yml   장중 자동 갱신 워크플로 (아래 '자동 갱신 켜기' 참고)
 ```
+
+## 자동 갱신 켜기 (한 번만)
+
+Pickle의 GitHub 연동에는 워크플로 파일을 쓸 권한이 없어서, 이 파일만은 GitHub 화면에서 한 번 넣어야 합니다.
+
+1. https://github.com/jeonghyunseok/goksorisam/new/main/.github/workflows 접속
+2. 파일 이름: `update-goksori.yml`
+3. `docs/github-actions-update-goksori.yml` 내용을 그대로 붙여넣고 Commit
+
+실행 시각은 평일 08:40, 장중 15분 간격(09:00~15:45), 16:10 KST입니다. 실패하면 기존 데이터를 그대로 두고 경고만 남깁니다.
 
 ## 점수 계산
 
