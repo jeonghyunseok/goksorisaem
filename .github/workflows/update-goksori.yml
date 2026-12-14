@@ -1,0 +1,52 @@
+name: 곡소리 데이터 갱신
+
+on:
+  schedule:
+    # 장전 (평일 08:40 KST) — 전일 종가 기준
+    - cron: "40 23 * * 0-4"
+    # 장중 (평일 09:00~15:45 KST, 15분 간격)
+    - cron: "*/15 0-6 * * 1-5"
+    # 장 마감 뒤 (평일 16:10 KST)
+    - cron: "10 7 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: goksori-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 데이터 수집
+        id: fetch
+        continue-on-error: true
+        run: python scripts/fetch_goksori.py --delay 0.8
+
+      - name: 바뀐 게 있으면 커밋
+        run: |
+          if [ -z "$(git status --porcelain data/)" ]; then
+            echo "변경 없음"
+            exit 0
+          fi
+          git config user.name "goksori-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/goksori.json
+          git commit -m "chore: 곡소리 데이터 갱신 ($(TZ=Asia/Seoul date '+%m-%d %H:%M') KST)"
+          git push
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 실패 알림 (데이터는 그대로 유지)
+        if: steps.fetch.outcome == 'failure'
+        run: echo "::warning::오늘 수집이 실패했어요. 기존 data/goksori.json 을 그대로 둡니다."
