@@ -320,7 +320,7 @@
     for (const tab of document.querySelectorAll(".tab")) {
       tab.classList.toggle("is-active", tab.dataset.view === name);
     }
-    window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
+    window.scrollTo({ top: 0, behavior: "auto" });
   }
 
   // ------------------------------------------------------------ data
@@ -353,7 +353,13 @@
     }
 
     const open = state.data.market_state === "open";
-    setStatus(open ? "is-open" : "is-closed", open ? "장중" : "장 마감");
+    const stamp = new Date(state.data.updated_at || state.data.generated_at || 0).getTime();
+    const stale = stamp && Date.now() - stamp > 2.5 * 60 * 60 * 1000;
+    if (stale) {
+      setStatus("is-closed", "업데이트 지연");
+    } else {
+      setStatus(open ? "is-open" : "is-closed", open ? "장중" : "장 마감");
+    }
 
     renderToday(state.data);
     renderRank();
